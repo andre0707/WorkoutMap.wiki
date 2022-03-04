@@ -1,0 +1,34 @@
+# Was kann ich tun, wenn nichts angezeigt wird?
+
+## 1. Prüfe, ob die Berechtigungen vorliegen
+
+Dazu in der Einstellungen App unter Datenschutz Health auswählen
+
+<img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/EinstellungenApp.png" width="400" alt="Filter">
+
+Dort dann *Workout Map* auswählen und sicherstellen, dass der Zugriff auf die in Health gespeicherten Daten gestattet ist
+
+<img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/Einstellungen-Datenschutz.png" width="400" alt="Filter">
+
+
+
+## 2. Berechtigung liegt vor, aber es wird nichts angezeigt
+
+Prüfe, ob in der Statistikbox oben links etwas angezeigt wird:
+
+<img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/Karte.png" width="400" alt="Filter">
+
+Falls nicht, passt eventuell der gefilterte Aktivitätstyp oder Trainingszeitraum nicht. Dazu den Filter betreten:
+
+<img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/Filter.png" width="400" alt="Filter">
+
+
+
+Falls die Statistikbox etwas anzeigt, aber die Routen nicht sichtbar sind, bitte die Routen Einstellungen prüfen.
+Wurde die Liniendicke zu dünn gewählt? Eventuell wurde eine Linienfarbe gewählt, die schwer zu erkennen ist?
+
+<img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/Linien-Einstellungen.png" width="400" alt="Filter">
+
+Wurde eventuell eine Linienfarbe ohne Deckkraft gewählt? 
+
+<img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/Farbe.png" width="400" alt="Filter">
