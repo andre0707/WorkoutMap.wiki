@@ -2,7 +2,7 @@
 
 ## 1. Prüfe, ob die Berechtigungen vorliegen
 
-Dazu in der Einstellungen App unter Datenschutz Health auswählen
+Dazu in der Einstellungen App unter Datenschutz *Health* auswählen
 
 <img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/EinstellungenApp.png" width="400" alt="Filter">
 
@@ -32,3 +32,11 @@ Wurde die Liniendicke zu dünn gewählt? Eventuell wurde eine Linienfarbe gewäh
 Wurde eventuell eine Linienfarbe ohne Deckkraft gewählt? 
 
 <img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/Farbe.png" width="400" alt="Filter">
+
+
+## Werden die Trainingsstrecken in der Health App angezeigt?
+
+*Workout Map* kann nur Trainingsstrecke darstellen, die auch in der *Health* App gespeichert sind. 
+Ob ein Training Streckendaten enthält, kann in der *Health* App geprüft werden. 
+Die *Health* App öffnen und unten rechts den Tab *Entdecken* auswählen. Dort dann weiter navigieren: *Aktivität* > *Trainings* > *Alle Daten anzeigen*.
+In der Liste ein Training auswählen und nachsehen, ob dort eine Trainingsstrecke angezeigt wird.
