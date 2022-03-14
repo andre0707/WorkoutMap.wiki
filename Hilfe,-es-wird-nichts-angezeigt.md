@@ -4,8 +4,13 @@
 
 *Workout Map* kann nur Trainingsstrecke darstellen, die auch in der **Health App** gespeichert sind. 
 Ob ein Training Streckendaten enthält, kann in der **Health App** geprüft werden. 
-Die **Health** App öffnen und unten rechts den Tab **Entdecken** auswählen. Dort dann weiter navigieren: **Aktivität > Trainings > Alle Daten anzeigen**.
+Die **Health App** öffnen und unten rechts den Tab **Entdecken** auswählen. Dort dann weiter navigieren: **Aktivität > Trainings > Alle Daten anzeigen**.<br>
 In der Liste ein Training auswählen und nachsehen, ob dort eine Trainingsstrecke angezeigt wird.
+
+
+Falls keine Strecken in der **Health App** gespeichert sind, kann dies unterschiedliche Gründe haben.<br>
+Hier gibt es weitere Informationen: [Trainingsaufzeichnungen](https://github.com/andre0707/WorkoutMap/wiki/Trainingsaufzeichnung)<br>
+Falls das Problem weiterhin besteht, bitte das [Problem melden](https://github.com/andre0707/WorkoutMap/issues/new/choose) oder eine Email schicken. Dies kann einfach aus der App heraus erfolgen. Dazu oben rechts auf das Zahnrad klicken um in die Einstellungen zu gelangen und dann nach unten scrollen und *Melde ein Problem (Email)* auswählen.
 
 
 ## Es liegen Strecken vor, aber *Workout Map* zeigt nichts an
@@ -34,7 +39,7 @@ Falls nicht, passt eventuell der gefilterte Aktivitätstyp oder Trainingszeitrau
 
 
 
-Falls die Statistikbox etwas anzeigt, aber die Routen nicht sichtbar sind, bitte die Routen Einstellungen prüfen.
+Falls die Statistikbox etwas anzeigt, aber die Routen nicht sichtbar sind, bitte die Routen Einstellungen prüfen.<br>
 Wurde die Liniendicke zu dünn gewählt? Eventuell wurde eine Linienfarbe gewählt, die schwer zu erkennen ist?
 
 <img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/Linien-Einstellungen.png" width="400" alt="Filter">
