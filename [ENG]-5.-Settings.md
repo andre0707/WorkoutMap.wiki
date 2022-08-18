@@ -31,6 +31,13 @@ This requires notifications to be switched on in the general Settings App.
 ## iCloud
 
 On devices with Health (your iPhone), you can enable iCloud synchronisation and see the file status.
-There is an own [iCloud chapter]() for further information
+There is an own [iCloud chapter](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-6.-iCloud-Synchronisation) for further information
 
 <img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/_Settings-iCloud.png" width="400" alt="iCloud Settings View">
+
+
+## Extended Settings
+
+Here are some extended settings listed. In most cases, you should not need them.
+However, they provide an option the reset all the map related settings back to default.
+There is also an option to delete the file with your cached routes.
