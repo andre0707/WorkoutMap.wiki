@@ -4,8 +4,8 @@ The map with your workout routes is the main screen of the app and what you usua
 
 <img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/_Map.png" width="400" alt="Workout Map">
 
-The navigation menu on the top gives you access to the Filter screen, sharing screen and Settings.
+The navigation menu on the top gives you access to the [Filter View](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-2.-Statistics-View), Sharing View and Settings View.
 The date range in which the workouts took place, is also displayed.
 
 On the top leading side of the map, there is a Statistics View which summarises the statistics of the displayed workouts.
-The statistics label is configurable. See [*Statistics View*](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-2.-Statistics-View) section for further information
+The statistics label is configurable. See [Statistics View](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-2.-Statistics-View) section for further information
