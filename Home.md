@@ -1,8 +1,8 @@
 ## English
 
-- [Main Map](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-1.-Main-Map-View)
+- [Main Map](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-1.-Main-Map)
 - [Statistics View](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-2.-Statistics-View)
-- [Filter](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-3.-Filter-View)
+- [Filter](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-3.-Filter)
 - [Explorer Score](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-4.-Explorer-Score)
 - [Settings](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-5.-Settings)
 - [iCloud](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-6.-iCloud-Synchronisation)
