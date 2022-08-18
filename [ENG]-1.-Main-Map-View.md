@@ -1,0 +1,11 @@
+# The map
+
+The map with your workout routes is the main screen of the app and what you usually see when the app starts.
+
+<img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/_Map.png" width="400" alt="Workout Map">
+
+The navigation menu on the top gives you access to the Filter screen, sharing screen and Settings.
+The date range in which the workouts took place, is also displayed.
+
+On the top leading side of the map, there is a statistics label which summarises the statistics of the displayed workouts.
+The statistics label is configurable. See **Statistics label** section for further information
