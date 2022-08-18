@@ -6,6 +6,7 @@
 - [Explorer Score](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-4.-Explorer-Score)
 - [Settings](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-5.-Settings)
 - [iCloud](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-6.-iCloud-Synchronisation)
+- [Sharing](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-7.-Sharing)
 
 
 ## German
