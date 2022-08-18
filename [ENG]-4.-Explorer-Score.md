@@ -25,4 +25,4 @@ The tiles can be enabled in the map types menu.
 <img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/_MapTypeAndOverlays.png" width="400" alt="Explorer Score Tiles">
 
 
-Use the [Settings View]() to customise the tiles color.
+Use the [Settings](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-5.-Settings) to customise the tiles color.
