@@ -8,4 +8,4 @@ The navigation menu on the top gives you access to the Filter screen, sharing sc
 The date range in which the workouts took place, is also displayed.
 
 On the top leading side of the map, there is a Statistics View which summarises the statistics of the displayed workouts.
-The statistics label is configurable. See **Statistics View** section for further information
+The statistics label is configurable. See [*Statistics View*](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-2.-Statistics-View) section for further information
