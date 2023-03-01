@@ -9,7 +9,15 @@
 - [Sharing](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-7.-Sharing)
 
 
+Feel free to open a [github feedback](https://github.com/andre0707/WorkoutMap/issues) or send an email if you have any questions or need help.
+
+
+
+
 ## German
 
 - [Hilfe, die Karte bleibt leer](https://github.com/andre0707/WorkoutMap/wiki/Hilfe,-es-wird-nichts-angezeigt)
 - [Trainingsaufzeichnungen](https://github.com/andre0707/WorkoutMap/wiki/Trainingsaufzeichnung)
+
+
+Falls es Probleme oder Fragen gibt, einfach ein [Feedback in GitHub](https://github.com/andre0707/WorkoutMap/issues) erstellen oder eine Email schicken.
