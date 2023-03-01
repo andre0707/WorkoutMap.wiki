@@ -30,7 +30,8 @@ This requires notifications to be switched on in the general Settings App.
 
 ## iCloud
 
-On devices with Health (your iPhone), you can enable iCloud synchronisation and see the file status.
+Workout Map on your iPhone will synchronise the cached workout data with your personal iCloud account.
+This allows the iPad and AppleTV app to display your routes on a bigger screen.
 There is an own [iCloud chapter](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-6.-iCloud-Synchronisation) for further information
 
 <img src="https://github.com/andre0707/WorkoutMap/blob/main/Wiki/img/_Settings-iCloud.png" width="400" alt="iCloud Settings View">
