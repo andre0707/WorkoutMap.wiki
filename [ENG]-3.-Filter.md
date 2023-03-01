@@ -28,3 +28,12 @@ If you pick an end date, all workouts before or on this date will be matched.
 
 
 There are also a couple of buttons for faster date range selection.
+
+
+## Region
+
+The region filter allows you to set a region inn which a workout must start to be counted. 
+It is strictly based on the start location of the workout.
+
+The region filter can be helpful if you want to check all workouts over a longer time period in a certain region.
+This can be helpful to see for example all hiking trips over the years in the alps.
