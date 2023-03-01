@@ -1,17 +1,23 @@
 # iCloud Synchronisation
 
-*Workout Map* allows the iCloud synchronisation with your other devices.
+*Workout Map* allows the iCloud synchronisation with your other devices through your personal iCloud account.
 
-You can enable iCloud synchronisation on a device with Health (usually an iPhone).
-See the related section in [Settings](https://github.com/andre0707/WorkoutMap/wiki/%5BENG%5D-5.-Settings).
-*Workout Map* will then synchronise the file with the cached routes to your other devices as well.
-If *Workout Map* is installed on a device without Health (for example an iPad) it will then use the cached routes file as its data source for workouts. Filter will also work on these devices.
-Keep in mind, only routes which were cached on your device with Health will be available on other devices.
+*Workout Map 2.0* added iCloud synchronisation as a feature wish from users.
+The synchronisation works with your personal iCloud account and allows Workout Map for iPad and AppleTV to show your routes also on bigger screens.
+If you do not like to synchronise with your other devices, you can switch off iCloud on the iOS settings app.
+
+Only routes which were analysed on your iPhone will be synchronised. 
+If you finished a new workout, you must first open *Workout Map* on your iPhone to analyse the workout. The data will then be analysed and should also appear on your iPad and AppleTV.
+
+Open a GitHub feedback or send an email if you have any questions or run into problems.
 
 
-## How to get your route on an iPad?
+## Deactivate iCloud synchronisation
 
-Let's say you just finished a run you tracked with Apple Watch.
-After making sure the Watch synced your run with your iPhone, the first step is to open *Workout Map* on your iPhone (make sure your filter includes the new workout).
-The app will then cache the new workout and start the iCloud upload.
-Once the upload completes, your other device will recognise the new data and download it.
+If you do not like to sync any data with your other devices, you can switch off iCloud synchronisation in the Settings app.
+Here are the steps:
+- Open the Settings app on your iPhone
+- Click on your name on the top
+- Click *iCloud*
+- Click *Show all* on the *APPS USING ICLOUD* section
+- Scroll down and deactivate the toggle for *Workout Map* 
